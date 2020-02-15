@@ -7,7 +7,7 @@ We focus on doing one thing, but doing it well. One of the crucial pieces of Fil
 # Table of contents
 
 * [Caddy](https://github.com/arrase/filebrowser/wiki/caddy)
-* [Command Line Interface](cli/README.md)
+* [Command Line Interface](https://github.com/arrase/filebrowser/wiki/cmd-interface)
   * [filebrowser](cli/filebrowser.md)
   * [filebrowser cmds](cli/filebrowser-cmds.md)
   * [filebrowser cmds add](cli/filebrowser-cmds-add.md)
@@ -38,8 +38,3 @@ We focus on doing one thing, but doing it well. One of the crucial pieces of Fil
   * [Custom Branding](configuration/custom-branding.md)
   * [Authentication Method](configuration/authentication-method.md)
   * [Command Runner](configuration/command-runner.md)
-* [Contributing](contributing/README.md)
-  * [Authentication Provider](contributing/authentication-provider.md)
-  * [Translations](contributing/translations.md)
-  * [CI and Releases](contributing/ci-and-releases.md)
-  * [Code of Conduct](contributing/code-of-conduct.md)
