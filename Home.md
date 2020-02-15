@@ -6,7 +6,7 @@ We focus on doing one thing, but doing it well. One of the crucial pieces of Fil
 
 # Table of contents
 
-* [Caddy](installation/caddy)
+* [Caddy](https://github.com/arrase/filebrowser/wiki/caddy)
 * [Command Line Interface](cli/README.md)
   * [filebrowser](cli/filebrowser.md)
   * [filebrowser cmds](cli/filebrowser-cmds.md)
