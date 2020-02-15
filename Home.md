@@ -6,9 +6,7 @@ We focus on doing one thing, but doing it well. One of the crucial pieces of Fil
 
 # Table of contents
 
-* [Features](features.md)
-* [Installation](installation/README.md)
-  * [Caddy](installation/caddy.md)
+* [Caddy](installation/caddy)
 * [Command Line Interface](cli/README.md)
   * [filebrowser](cli/filebrowser.md)
   * [filebrowser cmds](cli/filebrowser-cmds.md)
